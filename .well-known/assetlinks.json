@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.keyoboy.ripmonke",
+      "sha256_cert_fingerprints": ["2B:CA:01:39:4B:14:64:FB:06:DC:6B:6D:8C:18:33:4D:94:BC:5E:DE:2D:F0:5D:41:77:BE:B8:C8:9C:E7:10:D1"]
+    }
+  }
+]
